@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sohan Das</title>
+<meta name="description" content="Sohan Das, Senior Principal Engineer at WESEE. Post-quantum cryptography, quantum-safe communication and cryptographic protocols, with tools you can try.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07051a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='a' x2='1' y2='1'%3E%3Cstop stop-color='%234df3ff'/%3E%3Cstop offset='.5' stop-color='%239b7bff'/%3E%3Cstop offset='1' stop-color='%23ff5fd2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%2307051a'/%3E%3Cg fill='none' stroke='url(%23a)' stroke-width='3'%3E%3Cellipse cx='16' cy='16' rx='12' ry='5' transform='rotate(35 16 16)'/%3E%3Cellipse cx='16' cy='16' rx='12' ry='5' transform='rotate(-35 16 16)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<nav aria-label="Sections"><div class="links"><a href="#why">Why it matters</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#tools">Try the tools</a><a href="#topics">Topics</a><a href="#quantum">Quantum</a><a href="#conferences">Conferences</a><a href="#contact">Contact</a></div><a class="btn small" href="Sohan_Das_Resume.pdf" download>Resume</a></nav>
+
+<header class="hero">
+<canvas id="lattice" aria-hidden="true"></canvas>
+<div class="in">
+<div class="intro">
+<div>
+<h1>Sohan Das</h1>
+<p class="lead">I’m a cryptographic research engineer and Senior Principal Engineer at WESEE, Indian Navy. I build communication tools designed to stay private even after quantum computers arrive.</p>
+<p class="go"><a class="btn" href="Sohan_Das_Resume.pdf" download>Download resume (PDF)</a><a href="mailto:sohandas626@gmail.com">Email</a><a href="https://github.com/Sohandas123/">GitHub</a><a href="https://www.linkedin.com/in/sohan-das">LinkedIn</a></p>
+</div>
+<figure class="photo portrait"><img src="images/portrait.jpg" width="620" height="775" alt="Sohan Das in a light blue shirt and navy tie"></figure>
+</div>
+<p class="hint">Move across the lattice and it finds the point nearest to you. Easy here. In hundreds of dimensions nobody knows a fast way, and much of post-quantum encryption relies on that.</p>
+</div>
+</header>
+
+<main>
+<section class="band why" id="why"><div class="in">
+<h2>Every message you send crosses a room full of strangers</h2>
+<p class="sub">Type something, then switch encryption off and see what anyone on the network could read.</p>
+<div class="rig">
+<canvas id="wire" role="img" aria-label="Letters travelling from you to a friend, past an eavesdropper"></canvas>
+<div class="panel">
+<label class="field" for="why-msg">Your message<input id="why-msg" maxlength="48" value="Meet me at the station at 6" autocomplete="off"></label>
+<label class="switch" for="why-on"><input type="checkbox" role="switch" id="why-on" checked><span>Encryption</span></label>
+<p class="read"><b>The eavesdropper sees</b><output id="why-out"></output></p>
+</div></div>
+<div class="four">
+<div><h3>Paying</h3><p>A signature proves the payment came from you and that nobody changed the amount.</p></div>
+<div><h3>Chatting</h3><p>Only the people in the conversation hold the keys, not the networks in between.</p></div>
+<div><h3>Browsing</h3><p>Your browser agrees a secret with a server it has never met, in a few milliseconds.</p></div>
+<div><h3>Updating</h3><p>Your phone checks who made an update before it agrees to run it.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="expertise"><div class="in">
+<h2>What I work on</h2>
+<div class="mapwrap">
+<div class="areas" id="areas">
+<button type="button" id="area-0"><b>Post-quantum cryptography</b><span>I put post-quantum algorithms into OpenSSL, BoringSSL and NGINX to build a VPN, a browser and a web server.</span></button>
+<button type="button" id="area-1"><b>Cryptographic protocols</b><span>Zero-knowledge proofs, key exchange and secret sharing, written from the maths up in C and Rust.</span></button>
+<button type="button" id="area-2"><b>Mathematics and cryptology</b><span>M.Tech in Cryptology and Security from ISI Kolkata, after a B.Sc and M.Sc in mathematics.</span></button>
+<button type="button" id="area-3"><b>Secure systems</b><span>From a Raspberry Pi phone to its calling app, database and VPN.</span></button>
+<button type="button" id="area-4"><b>Security testing</b><span>Network and web analysis, including a supervised SQL injection project.</span></button>
+</div>
+<canvas id="map" role="img" aria-label="A moving map of the skills in the selected area"></canvas>
+</div>
+<h3 class="gap">Experience</h3>
+<div class="row"><p>Aug 2026 – present</p><div><h4>Senior Principal Engineer, WESEE (Indian Navy)</h4><p class="soft">Cryptographic research engineer at the Weapons and Electronics Systems Engineering Establishment, under India’s Ministry of Defence. WESEE is the Navy’s chief architect of combat systems, data links and crypto products.</p></div></div>
+<div class="row"><p>Aug 2023 – Aug 2026</p><div><h4>Principal Engineer Grade A, WESEE</h4><p class="soft">Built quantum-safe versions of everyday tools: VPN, browser, web server and IP phone.</p></div></div>
+<div class="row"><p>Jan 2023 – Jun 2023</p><div><h4>Intern, WESEE</h4><p class="soft">Assistant Developer Grade A.</p></div></div>
+</div></section>
+
+<section class="band glow" id="projects"><div class="in">
+<h2>Projects</h2>
+<div class="two">
+<article><h3>Quantum-safe VPN, browser and server</h3><p class="soft">Aug 2023 – Jan 2024</p>
+<p>I added liboqs, the open-source library of post-quantum algorithms submitted to NIST’s competition, to the software that secures ordinary web and VPN traffic. For OpenSSL it plugs in as a provider.</p>
+<ul class="chain flow"><li class="head"><span>Algorithms</span><span>Added to</span><span>Result</span></li><li><span>liboqs</span><span>OpenSSL</span><b>OpenVPN</b></li><li><span>liboqs</span><span>BoringSSL</span><b>Chromium</b></li><li><span>liboqs</span><span>NGINX</span><b>Web server</b></li></ul></article>
+<article><h3>Quantum-safe IP phone</h3><p class="soft">Feb 2024 – Jun 2024</p>
+<p>A 3D-printed phone for audio and video calls. A call can only start once the device has joined the Quantum Safe VPN. It also works with the SafeLink video conferencing solution.</p>
+<ul class="chain pair"><li><span>Hardware</span><b>Raspberry Pi 4B</b></li><li><span>Calls</span><b>Jitsi, over WebRTC</b></li><li><span>App</span><b>React and Electron</b></li><li><span>Backend</span><b>Express.js, PostgreSQL, Redis</b></li></ul></article>
+</div>
+<h3 class="gap">Protocols and other code</h3>
+<div class="p"><h4><a href="https://github.com/Sohandas123/Symmetric_Key_distr_Protocolo">Symmetric key management and distribution</a></h4><p>My final-year dissertation: a mutually authenticated client–server protocol that distributes symmetric keys to users of the same offline server, with a PyQt5 client app.</p><p class="soft">Feb – Jun 2023</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/APIs">Encryption and decryption API</a></h4><p>Encrypts and decrypts text with keys from a large key bank. A second API fetches the keys, using randomly generated indices.</p><p class="soft">Apr 2023</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/fiat_shamir">Schnorr identification scheme</a></h4><p>A zero-knowledge proof in C: the prover shows that she knows a secret without revealing it.</p><p class="soft">Jan 2023</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/Cryptology_2022/tree/main/Elliptic_Curve_Key_Exchange">ECDH key exchange</a></h4><p>Elliptic-curve Diffie–Hellman in C: two parties agree on a shared secret over an insecure channel.</p><p class="soft">Dec 2022</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/ShamirSecretSharing_Lagrange">Shamir’s Secret Sharing</a></h4><p>Multi-party computation in Rust: any k of n parties can recover a secret, by polynomial interpolation over a finite field.</p><p class="soft">Oct 2022</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/Cryptology_2022/tree/main/SQL%20Injection">SQL injection attack</a></h4><p>A security project in PHP and HTML, supervised by Mustafizur Rahman, ISI Kolkata.</p><p class="soft">Sep – Oct 2022</p></div>
+<div class="p"><h4><a href="https://github.com/Sohandas123/Cryptology_2022/blob/main/DES/DES_Enc_Dec.c">DES and OFB mode</a></h4><p>Designed and implemented in C, supervised by <a href="https://www.isical.ac.in/~skarati/">Sabyasachi Karati</a>, ISI Kolkata. <a href="https://github.com/Sohandas123/Cryptology_2022/blob/main/DES/DES_REPORT.pdf">Read the report</a></p><p class="soft">Aug – Sep 2022</p></div>
+<div class="p"><h4><a href="https://drive.google.com/file/d/1EqFdlAnodPxG3AmoXzkOYS8Unh-z4ZWd/view">Library database</a></h4><p>Tables, relations and ER diagrams for a library, implemented in SQL. Supervised by Dr. Anisur Rahaman Molla, ISI Kolkata.</p><p class="soft">Jun 2022</p></div>
+</div></section>
+
+<section class="band" id="tools"><div class="in">
+<h2>Plug in and play</h2>
+<p class="sub">These tools run real algorithms inside your browser. Nothing you type leaves this page. They’re for learning, so don’t protect real secrets with them.</p>
+
+<div class="rig pipe">
+<div class="rigtop"><h3>Build an encryption chain</h3><p>Click a module, or drag it into the chain, and watch your message change at every step.</p></div>
+<div class="shelf" id="shelf"></div>
+<div class="presets" id="presets"><span>Or start from</span></div>
+<label class="field" for="pipe-msg">Message<input id="pipe-msg" maxlength="80" value="Hello from Kolkata" autocomplete="off"></label>
+<ol id="chain" aria-label="Encryption chain"></ol>
+<p class="read" id="back" aria-live="polite"></p>
+</div>
+
+<div class="rig">
+<div class="rigtop"><h3>Agree a secret that a quantum computer can’t steal</h3><p>This is ML-KEM-768, the lattice-based key exchange standardised by NIST. Every coloured square is one real byte.</p></div>
+<canvas id="kem" role="img" aria-label="A public key travels to the server, a ciphertext travels back, and both sides hold the same secret"></canvas>
+<div class="panel"><button type="button" class="btn" id="kem-run">Run a new exchange</button>
+<label class="switch" for="kem-tamper"><input type="checkbox" role="switch" id="kem-tamper"><span>Flip one bit on the way back</span></label>
+<p class="read"><b id="kem-verdict"></b><output id="kem-out"></output></p></div>
+</div>
+
+<div class="duo">
+<div class="rig"><div class="rigtop"><h3>Sign it, then try to cheat</h3><p>Sign the message with ML-DSA-65, then change even one character.</p></div>
+<label class="field" for="sig-msg">Message<input id="sig-msg" maxlength="80" value="Pay Asha ₹500" autocomplete="off"></label>
+<button type="button" class="btn" id="sig-run">Sign this message</button>
+<canvas class="bytes" id="sig-bytes" aria-hidden="true"></canvas>
+<p class="read" aria-live="polite"><b id="sig-verdict"></b><span id="sig-out"></span></p></div>
+
+<div class="rig"><div class="rigtop"><h3>Split a secret five ways</h3><p>Any three of these shares rebuild it. Two reveal nothing at all.</p></div>
+<label class="field" for="sss-msg">Text to split<input id="sss-msg" maxlength="24" value="Tiger at dawn" autocomplete="off"></label>
+<div class="shares" id="shares"></div>
+<p class="read" aria-live="polite"><b id="sss-verdict"></b><output id="sss-out"></output></p></div>
+</div>
+</div></section>
+
+<section class="band" id="topics"><div class="in">
+<h2>Cryptography in motion</h2>
+<div class="story">
+<div class="stage"><canvas id="scene" role="img" aria-label="Animated drawing of the topic being read"></canvas></div>
+<div class="steps">
+<article data-scene="lattice"><h3>Lattices and post-quantum encryption</h3><p>The same grid of points can be described by short, tidy vectors or by long, nearly parallel ones. Holding the tidy version makes hard problems easy; publishing only the messy one keeps attackers out, even those with a quantum computer.</p><p>NIST’s ML-KEM and ML-DSA standards both rest on lattice problems.</p><p class="used">Used in my quantum-safe VPN, browser and server</p></article>
+<article data-scene="zk"><h3>Zero-knowledge proofs</h3><p>Convince someone you know a secret without showing it. In Schnorr’s scheme the prover commits to a random value, receives a challenge, and answers in a way that only the secret’s owner can.</p><p>The verifier checks one equation and learns nothing else.</p><p class="used">Implemented in C</p></article>
+<article data-scene="share"><h3>Secret sharing and multi-party computation</h3><p>With one or two shares, endless curves still fit and the secret could be anything. The third share leaves exactly one curve.</p><p>Multi-party computation builds on this to compute on data that nobody reveals.</p><p class="used">Implemented in Rust</p></article>
+<article data-scene="fhe"><h3>Homomorphic encryption</h3><p>Do arithmetic on data while it stays encrypted. A server adds two ciphertexts that look like noise, and only the key holder can open the result.</p><p>Every operation adds a little more noise. Managing it is what makes fully homomorphic encryption difficult.</p></article>
+<article data-scene="ec"><h3>Elliptic curves</h3><p>Draw a line through two points on the curve, find where it meets the curve again, and reflect. That is addition. Repeating it is quick; working out how many times it was repeated is not.</p><p>It secures most key exchanges today, but a large quantum computer would break it.</p><p class="used">ECDH key exchange, implemented in C</p></article>
+<article data-scene="merkle"><h3>Hash-based signatures</h3><p>A Merkle tree commits to many values with a single root. To prove that one leaf belongs, show only the neighbours along its path.</p><p>SLH-DSA, NIST’s hash-based signature standard, uses such trees and needs no assumption beyond a secure hash function.</p></article>
+<article data-scene="ascon"><h3>Permutations and symmetric design</h3><p>Flip one bit of input and, a few rounds later, about half of the state has changed. This drawing runs the real Ascon permutation twice, one bit apart, and marks every bit that differs.</p><p>NIST standardised Ascon for small devices with little power to spare.</p><p class="used">Related work: DES and OFB mode, in C</p></article>
+</div>
+</div>
+</div></section>
+
+<section class="band quantum" id="quantum"><div class="in">
+<h2>The quantum lab</h2>
+<p class="sub">Quantum physics threatens some of today’s cryptography and offers new kinds of it. Here are the ideas behind both, as simulations you can run.</p>
+
+<div class="bench">
+<canvas id="qubit" role="img" aria-label="A qubit drawn as an arrow inside a sphere. Drag to turn it."></canvas>
+<div><h3>A qubit can be both, until you look</h3>
+<p>A bit is 0 or 1. A qubit can point anywhere on this sphere, holding a blend of the two. Measuring forces a choice, and the blend is gone.</p>
+<label class="range" for="q-tilt">Blend<input type="range" id="q-tilt" min="0" max="180" value="70"></label>
+<label class="range" for="q-phase">Phase<input type="range" id="q-phase" min="0" max="360" value="40"></label>
+<div class="odds"><span id="q-p0"></span><i id="q-bar"></i><span id="q-p1"></span></div>
+<p class="go"><button type="button" class="btn" id="q-one">Measure it</button><button type="button" class="plain" id="q-many">Measure 100 fresh copies</button></p>
+<p class="read" id="q-out" aria-live="polite">Drag the arrow, then measure.</p></div>
+</div>
+
+<div class="bench wide">
+<div><h3>A key that notices eavesdroppers</h3>
+<p>In BB84, each bit travels on a single photon, prepared and measured in one of two randomly chosen ways. Alice and Bob keep only the bits where their choices match. A spy must guess too, and wrong guesses scramble about a quarter of the key.</p>
+<p class="go"><label class="switch" for="bb-eve"><input type="checkbox" role="switch" id="bb-eve"><span>Let Eve listen in</span></label><button type="button" class="plain" id="bb-more">Send 200 photons at once</button></p>
+<p class="read"><b id="bb-verdict"></b><output id="bb-out"></output></p></div>
+<canvas id="bb84" role="img" aria-label="Photons travel from Alice to Bob, building a shared key"></canvas>
+</div>
+
+<div class="bench">
+<canvas id="bell" role="img" aria-label="Pairs of entangled photons fly to two detectors"></canvas>
+<div><h3>Entangled pairs answer together</h3>
+<p>Neither photon has an answer before it is measured, yet with both detectors at the same angle the two always agree. Turn one away and the agreement falls along a curve that no pre-arranged plan can match. The E91 protocol builds keys from this.</p>
+<label class="range" for="bell-angle">Angle between detectors: <span id="bell-deg"></span><input type="range" id="bell-angle" min="0" max="90" value="0"></label>
+<p class="read"><b id="bell-verdict"></b><output id="bell-out"></output></p></div>
+</div>
+
+<h3 class="gap">What a large quantum computer would change</h3>
+<div class="fate">
+<div><b>RSA, Diffie–Hellman, elliptic curves</b><p class="bad">Broken by Shor’s algorithm</p><p>Replace with ML-KEM for key exchange, and ML-DSA or SLH-DSA for signatures.</p></div>
+<div><b>AES</b><p class="mid">Weakened by Grover’s algorithm</p><p>Use 256-bit keys.</p></div>
+<div><b>SHA-2 and SHA-3</b><p class="ok">Still standing</p><p>Choose longer outputs where the margin matters.</p></div>
+</div>
+<p class="note">The risk starts before the machine exists. Encrypted traffic can be recorded now and opened later, so anything that must stay secret for years needs quantum-safe protection today.</p>
+<h3 class="gap">More quantum ideas, briefly</h3>
+<dl class="ideas">
+<div><dt>No-cloning</dt><dd>An unknown quantum state can’t be copied, so a spy can’t keep a duplicate to study later.</dd></div>
+<div><dt>Quantum randomness</dt><dd>Measurement results are unpredictable by nature, which makes them a good source of keys.</dd></div>
+<div><dt>Teleportation</dt><dd>Entanglement plus two ordinary bits can move a quantum state to another place. It never travels faster than light.</dd></div>
+<div><dt>QKD and post-quantum</dt><dd>QKD needs quantum hardware and special links. Post-quantum cryptography runs on the computers we already have.</dd></div>
+</dl>
+</div></section>
+
+<section class="band" id="conferences"><div class="in">
+<h2>Recent conferences</h2>
+<div class="two confs">
+<article><figure class="photo"><img loading="lazy" src="images/indocrypt-2026.jpg" width="1200" height="900" alt="Sohan Das wearing a conference badge beside the Indocrypt 2026 banner"></figure>
+<h3>Indocrypt 2026</h3>
+<p class="soft">13–16 December 2026, The Chancery Pavilion, Bengaluru</p>
+<p>The 27th International Conference on Cryptology in India, organised by C-DAC Bangalore under the aegis of the Cryptology Research Society of India.</p>
+<h4>On the programme</h4>
+<ul><li>Cryptography in a Post-Quantum, Post-AGI World<span>Ittai Abraham, a16z</span></li><li>Castles on Thin Ice? The Assumptions Underlying Cryptography<span>Shweta Agrawal, IIT Madras</span></li><li>Permutation-based MAC Functions<span>Bart Mennink, Maastricht University</span></li></ul>
+<p><a href="https://indocrypt2026.cdacb.in/">Conference website</a></p></article>
+<article><figure class="photo"><img loading="lazy" src="images/aiss-2026.jpg" width="784" height="588" alt="Sohan Das in front of the large AISS 2026 sign"></figure>
+<h3>AISS 2026</h3>
+<p class="soft">9–11 December 2026, Pullman Aerocity, New Delhi</p>
+<p>The 21st Annual Information Security Summit, run by the Data Security Council of India, the not-for-profit body set up by Nasscom.</p>
+<h4>Among its focus areas</h4>
+<ul><li>Quantum and the digital value chain</li><li>Technology and national security</li><li>Geopolitics and machine-speed defence</li><li>AI and the cyber value chain</li><li>New privacy challenges</li></ul>
+<p><a href="https://www.dsci.in/event/aiss-2026/">Summit website</a></p></article>
+</div>
+<h3 class="gap">Earlier</h3>
+<ul class="four past"><li><b>Naval Commanders’ Conference</b>New Delhi, 2023, 2024 and 2025</li><li><b><a href="https://asiacrypt.iacr.org/2024/">Asiacrypt 2024</a></b>Kolkata</li><li><b>Rendezvous 2024</b>Ethical hacking workshop, IIT Delhi</li><li><b><a href="https://www.tcgcrest.org/indocrypt-2022/">Indocrypt 2022</a></b>Cryptology Research Society of India</li></ul>
+</div></section>
+
+<section class="band glow" id="background"><div class="in">
+<h2>Education and skills</h2>
+<div class="row"><p>2021 – 2023</p><div><h4>M.Tech in Cryptology and Security</h4><p class="soft">Indian Statistical Institute, Kolkata</p></div></div>
+<div class="row"><p>2019 – 2021</p><div><h4>M.Sc in Pure Mathematics</h4><p class="soft">Ballygunge Science College, University of Calcutta</p></div></div>
+<div class="row"><p>2016 – 2019</p><div><h4>B.Sc (Honours) in Mathematics</h4><p class="soft">Maulana Azad College, University of Calcutta</p></div></div>
+<div class="two lower">
+<div><h3>Skills</h3><dl>
+<dt>Cryptography</dt><dd>Post-quantum cryptography, zero-knowledge proofs, multi-party computation, homomorphic encryption, quantum cryptology, cryptanalysis</dd>
+<dt>Languages</dt><dd>C/C++, Python, SageMath, SQL, JavaScript, Node.js, React, HTML, CSS</dd>
+<dt>Security and networking</dt><dd>OpenSSL, OpenVPN, GnuPG, Wireshark, Burp Suite, ZAP, Aircrack-ng</dd>
+<dt>Systems and data</dt><dd>Linux, shell scripting, Debian packaging, VMware, VirtualBox, MySQL, PostgreSQL, MongoDB</dd>
+<dt>Tools</dt><dd>Git, GitHub, Electron, PyQt5, VS Code, Jupyter, Google Colab, LaTeX, MS Office</dd></dl></div>
+<div><h3>Awards and exams</h3><dl>
+<dt>DST INSPIRE SHE</dt><dd>Ministry of Science and Technology, Government of India, for academic excellence in undergraduate and postgraduate study</dd>
+<dt>GATE, Computer Science</dt><dd>Qualified in 2023 and 2025</dd>
+<dt>GATE, Mathematics</dt><dd>Qualified in 2021</dd>
+<dt>First rank in the block</dt><dd>Higher Secondary board exam</dd></dl></div>
+</div>
+</div></section>
+</main>
+
+<footer class="band end" id="contact"><div class="in">
+<h2>Contact</h2>
+<p class="mail"><a href="mailto:sohandas626@gmail.com">sohandas626@gmail.com</a></p>
+<p class="go"><a class="btn" href="Sohan_Das_Resume.pdf" download>Download resume (PDF)</a><a href="https://github.com/Sohandas123/">GitHub</a><a href="https://www.linkedin.com/in/sohan-das">LinkedIn</a><a href="#top">Back to top</a><span>Kolkata, West Bengal</span></p>
+<p class="soft fine">The tools use the open-source <a href="https://github.com/paulmillr/noble-post-quantum">noble</a> cryptography libraries.</p>
+</div></footer>
+
+<script src="js/vendor/noble.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/lattice.js"></script>
+<script src="js/why.js"></script>
+<script src="js/map.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/topics.js"></script>
+<script src="js/quantum.js"></script>
+<script src="js/photos.js"></script>
+</body>
+</html>
